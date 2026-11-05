@@ -4,7 +4,7 @@ Find restaurants that serve schnitzel lunch in Gothenburg. Select a weekday in t
 
 ## Technology
 
-React, TanStack Start and Router, TanStack Query, Tailwind CSS, MapLibre, Paraglide, and Kysely with Turso/libSQL. Node.js 24 and pnpm 11 are required. `.node-version` pins local development to Node 24.21.0. Vercel uses its supported Node 24 runtime and manages patch updates. Kysely and libSQL stay within the versions supported by the Turso dialect.
+React, TanStack Start and Router, TanStack Query, Tailwind CSS, MapLibre, Paraglide, and Kysely with Turso/libSQL. Node.js 24 and pnpm 11 are required. `.node-version` pins local development to Node 24.22.2. Vercel uses its supported Node 24 runtime and manages patch updates. Kysely and libSQL stay within the versions supported by the Turso dialect.
 
 ## Local development
 

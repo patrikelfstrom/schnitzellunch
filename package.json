@@ -1,6 +1,6 @@
 {
   "name": "schnitzellunch",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -20,39 +20,39 @@
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",
     "@libsql/client": "^0.15.15",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.4",
     "@tanstack/react-query": "latest",
     "@tanstack/react-router": "latest",
     "@tanstack/react-start": "latest",
     "@vis.gl/react-maplibre": "^8.1.3",
     "cheerio": "^1.2.0",
-    "kysely": "^0.28.17",
+    "kysely": "^0.28.19",
     "kysely-turso": "latest",
-    "maplibre-gl": "^6.11.2",
+    "maplibre-gl": "^6.16.0",
     "nitro": "latest",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "tailwindcss": "^4.3.3",
-    "zod": "^4.6.5"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.4",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@inlang/paraglide-js": "^2.25.4",
+    "@inlang/paraglide-js": "^2.29.3",
     "@inlang/plugin-message-format": "4.4.4",
     "@testing-library/react": "^16.3.3",
-    "@types/node": "^24.19.1",
+    "@types/node": "^24.19.2",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.1",
-    "jsdom": "^30.1.1",
+    "@vitejs/plugin-react": "^6.2.1",
+    "jsdom": "^30.1.3",
     "oxfmt": "^0.71.0",
-    "oxlint": "^1.86.0",
+    "oxlint": "^1.91.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.3.2",
-    "vitest": "^5.0.3"
+    "vite": "^8.3.5",
+    "vitest": "^5.1.0"
   },
   "engines": {
-    "node": "^24"
+    "node": "^24.22.2"
   },
   "packageManager": "pnpm@11.19.0"
 }
